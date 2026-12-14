@@ -46,9 +46,10 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://codeberg.org/ladigitale/digisteps/archive/0.9.4.tar.gz"
-    sha256 = "517d26ca0afdccdc80607bd9822dc6b69c162387c8d6518a9c96b5acd4088aaa"
+    url = "https://codeberg.org/ladigitale/digisteps/releases/download/0.9.4/digisteps-v0.9.4.zip"
+    sha256 = "d5dfc112cd6575d0f5de6744c8659be2624bbb3d2850ace303c931cdaf83c25a"
     autoupdate.strategy = "latest_forgejo_release"
+    autoupdate.asset = "^digisteps-.*\\.zip$"
 
     [resources.system_user]
 
