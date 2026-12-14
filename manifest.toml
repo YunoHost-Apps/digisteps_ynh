@@ -7,7 +7,7 @@ name = "Digisteps"
 description.en = "Create simple online educational pathes"
 description.fr = "Créer des parcours pédagogiques simples en ligne"
 
-version = "0.6.6~ynh1"
+version = "0.9.4~ynh1"
 
 maintainers = ["Pierre-Amiel Giraud"]
 
@@ -20,7 +20,7 @@ userdoc = "https://ladigitale.dev/blog/digisteps-pour-creer-des-parcours-pedagog
 code = "https://codeberg.org/ladigitale/digisteps"
 
 [integration]
-yunohost = ">= 12.1.17"
+yunohost = ">= 12.1.39"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
@@ -46,9 +46,10 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://codeberg.org/ladigitale/digisteps/archive/0.6.6.tar.gz"
-    sha256 = "8f5c459e2e667dbff7d858d114df84dd5ea3e93090ace3e92f99a0602b85de74"
+    url = "https://codeberg.org/ladigitale/digisteps/releases/download/0.9.4/digisteps-v0.9.4.zip"
+    sha256 = "d5dfc112cd6575d0f5de6744c8659be2624bbb3d2850ace303c931cdaf83c25a"
     autoupdate.strategy = "latest_forgejo_release"
+    autoupdate.asset = "^digisteps-v.*\\.zip$"
 
     [resources.system_user]
 
@@ -59,4 +60,4 @@ ram.runtime = "50M"
     main.url = "/"
 
     [resources.apt]
-    packages = "php8.3-sqlite3, php8.3-gd"
+    packages = "php8.5-sqlite3, php8.5-gd"
